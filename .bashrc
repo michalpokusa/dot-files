@@ -5,7 +5,7 @@ export PATH="$PATH:~:."
 export EDITOR="vim"
 
 # Preprent with date and time
-export PS1="[\[\033[38;5;239m\]\$(date +%Y-%m-%d\\ %H:%M:%S)\[\033[0m\]] $PS1"
+export PS1="\[\033[38;5;239m\]\w\[\033[0m\]$ "
 
 # Fix for tmux
 export TERM="xterm-256color"
