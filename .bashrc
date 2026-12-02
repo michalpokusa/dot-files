@@ -172,13 +172,14 @@ alias dcp='docker compose pull'
 alias dcl='docker compose logs'
 
 function gl() {
-    GIT_PAGER='less -R' command git log \
+    GIT_PAGER='less -RS' command git log \
         --graph \
         --all \
         --full-history \
         --author-date-order \
         --date=format:'%Y-%m-%d %H:%M:%S' \
-        --format=format:'%C(bold blue)%h%C(reset) - %C(auto)%d%C(reset) %C(white)%s%C(reset) %C(dim white)- %an at %ad %C(dim black)(%ar)%C(reset)'
+        --format=format:'%C(bold blue)%h%C(reset) - %C(auto)%d%C(reset) %C(white)%s%C(reset) %C(dim white)- %an at %ad %C(dim black)(%ar)%C(reset)' \
+        "$@"
 }
 
 alias gwl='git worktree list'
